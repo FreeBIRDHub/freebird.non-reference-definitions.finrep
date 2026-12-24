@@ -1,0 +1,10 @@
+{
+  "source_repository": "https://github.com/regcommunity/freebird.eil67.non-reference-definitions.finrep",
+  "source_commit": "103e94c74a65ee501d2d6a24398cd7d19fb76bd9",
+  "source_tag": "v2.0.0",
+  "target_repository": "https://github.com/FreeBIRDHub/freebird.eil67.non-reference-definitions.finrep",
+  "target_tag": "v2.0.0",
+  "content": "Registered artefacts, module identities, and module versions are unchanged.",
+  "changes": "Active repository locations and workspace commit lock updated for FreeBIRDHub.",
+  "scope": "The selected source release and its Git history; historical refs and releases remain upstream."
+}

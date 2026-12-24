@@ -1,0 +1,139 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/domain.csv",
+      "row_selector": "non-reference definition rows",
+      "rows_expected": 171,
+      "rows_written": 171,
+      "semantic_type": "domain",
+      "sha256": "2e7349a89e872935fe833cb51354bfaf2b7f14705650b19f66112d3aed72f433",
+      "source_file": "artefacts/smcubes_artefacts/domain.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/framework.csv",
+      "row_selector": "non-reference definition rows",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "semantic_type": "framework",
+      "sha256": "43069ca88f97164a18d466afcbba819c8404d15930050301d67d7c5a21377d14",
+      "source_file": "artefacts/smcubes_artefacts/framework.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/framework_version.csv",
+      "row_selector": "non-reference definition rows",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "semantic_type": "framework_version",
+      "sha256": "bd21418c1f4124a7e1f3ae6dd617983bcb033c4d127e5fc43743ae1b078d9a87",
+      "source_file": "artefacts/smcubes_artefacts/framework_version.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/maintenance_agency.csv",
+      "row_selector": "non-reference definition rows",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "semantic_type": "maintenance_agency",
+      "sha256": "1c46aa7b71c9536a5aa75c96e235fc96888b965e92b8ca2e38ccc69389f8e80c",
+      "source_file": "artefacts/smcubes_artefacts/maintenance_agency.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/member.csv",
+      "row_selector": "non-reference definition rows",
+      "rows_expected": 25880,
+      "rows_written": 25880,
+      "semantic_type": "member",
+      "sha256": "7caeccd1b1427cf17e97bad648196822ab901d68e104c0fed857ad300956bc33",
+      "source_file": "artefacts/smcubes_artefacts/member.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/variable.csv",
+      "row_selector": "non-reference definition rows",
+      "rows_expected": 3331,
+      "rows_written": 3331,
+      "semantic_type": "variable",
+      "sha256": "ce90dc7f08f5616194edc7fa9446c3d894d470910fdc16c2f6eb3110d49d4328",
+      "source_file": "artefacts/smcubes_artefacts/variable.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/variable_set.csv",
+      "row_selector": "non-reference definition rows",
+      "rows_expected": 210,
+      "rows_written": 210,
+      "semantic_type": "variable_set",
+      "sha256": "6eef03070454eba3b42d3b3865a483c3b93b3377c8c1cc3539963b84679bc057",
+      "source_file": "artefacts/smcubes_artefacts/variable_set.csv"
+    }
+  ],
+  "based_on_release": {
+    "branch": "regcommunity-demo-1.2.0",
+    "commit": "ffd6604663ea4ad701b4ee5d860f977b5ec348af",
+    "note": "Updated module content and metadata; see Git history and RELEASE_NOTES.md.",
+    "repository_url": "https://github.com/regcommunity/freebird.eil67.non-reference-definitions.finrep"
+  },
+  "copied_from": {
+    "branch": "v1.2.0",
+    "commit": "5f39d7ab35c5ebc925f64ce80bd0953b7d98a875",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/freebird.eil67.non-reference-definitions.finrep"
+  },
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.reference-definitions.shared"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.reference-definitions.shared": "v1.3.0"
+  },
+  "extracted_from": {
+    "branch": "feat/f04_05_inline",
+    "commit": "e00d0d4f9a84f52034e9b0d2a8587c2ce9466995",
+    "path": "modules/freebird.eil67.non-reference-definitions.finrep",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/modular_artifacts_eil_67_sm2"
+  },
+  "module_id": "freebird.non-reference-definitions.finrep",
+  "module_type": "non_reference_definitions",
+  "notes": [
+    "EBA/non-reference definition rows from the flat SM Cubes export.",
+    "Coordinated RBirdwatcher release v9.5.0; all selected content-module dependencies use v9.5.0.",
+    "Coordinated RBirdwatcher release v9.6.0; dependency tags and exact commit pins updated together.",
+    "Coordinated RBirdwatcher release v9.7.0; dependency tags and exact commit pins updated together.",
+    "BIRD 6.8 header-alignment testing branch based on v9.7.0; see BIRD_6_8_HEADER_MIGRATION.json for preserved values and compatibility.",
+    "FreeBIRDHub v0.9.1 copies the verified RBirdwatcher BIRD 6.8 content; dependencies select v0.9.1 tags and exact FreeBIRDHub commits.",
+    "v0.9.2: coordinated module versions, tags and exact dependency commits; content preserved.",
+    "v0.9.3: coordinated FINREP module and test-suite release with exact dependency pins; includes the published F04.01 parent cube-link repair.",
+    "FreeBIRDHub release v0.9.6; module version, dependency versions, dependency tags and exact commit pins updated together.",
+    "FreeBIRDHub release v0.9.8; content of BIRD-Software-Solutions freebird.non-reference-definitions.finrep v0.9.8 (bbaa839768bd), with release repository URLs and exact dependency commit pins pointing at FreeBIRDHub.",
+    "FreeBIRDHub release v0.9.9: content unchanged; dependencies pinned to their v0.9.9 commits.",
+    "FreeBIRDHub release v0.9.10: content unchanged; dependencies pinned to their v0.9.10 commits.",
+    "FreeBIRDHub release v0.9.11: content unchanged; dependencies pinned to their v0.9.11 commits.",
+    "FreeBIRDHub release v0.9.12: content unchanged; dependencies pinned to their v0.9.12 commits.",
+    "FreeBIRDHub release v0.9.13: content unchanged; dependencies pinned to their v0.9.13 commits.",
+    "FreeBIRDHub release v0.9.14: content unchanged; dependencies pinned to their v0.9.14 commits.",
+    "FreeBIRDHub release v0.9.15: content unchanged; dependencies pinned to their v0.9.15 commits."
+  ],
+  "origin_repository_source": {
+    "branch": "v0.9.3",
+    "commit": "06e69edb3ba23307eb5b960bceb115092a3bc92d",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.eil67.non-reference-definitions.finrep"
+  },
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.non-reference-definitions.finrep"
+  },
+  "smcubes_standard": "2.0",
+  "source_commit": "7591fcfbd9600f9eed29e569939ecb960a334a70",
+  "source_repo": "https://github.com/BIRD-Software-Solutions/modular_artifacts_eil_67_sm2",
+  "status": "release",
+  "version": "v1.3.0"
+}

@@ -1,0 +1,163 @@
+{
+  "baseline_tag": "v9.7.0",
+  "baseline_commit": "46f81ec10a1b789182a61d11b3a8c9632165aecc",
+  "version": "v9.7.0-ecb68.1",
+  "branch": "feat/match_ecb_file_headers",
+  "files": [
+    {
+      "path": "artefacts/smcubes_artefacts/maintenance_agency.csv",
+      "rows": 1,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "CODE",
+        "NAME",
+        "DESCRIPTION"
+      ],
+      "header": [
+        "MAINTENANCE_AGENCY_ID",
+        "CODE",
+        "NAME",
+        "DESCRIPTION",
+        "DELETED"
+      ],
+      "old_sha256": "01c5c4eab76c8b0a27d3701de50cbfc1a46042b4e8fb3a3988117bd981a8901a",
+      "sha256": "1c46aa7b71c9536a5aa75c96e235fc96888b965e92b8ca2e38ccc69389f8e80c"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/member.csv",
+      "rows": 25880,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "MEMBER_ID",
+        "CODE",
+        "NAME",
+        "DOMAIN_ID",
+        "DESCRIPTION",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "MAINTENANCE_AGENCY_ID",
+        "MEMBER_ID",
+        "CODE",
+        "NAME",
+        "DOMAIN_ID",
+        "DESCRIPTION",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "2d2981c1c494fa96ef79f35005a67df354003121aaabf628d16ce20c45741b57",
+      "sha256": "8ad53010788966cdc8f92682572020dd72e6868658c2d74e7492456b2448ce2d"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/domain.csv",
+      "rows": 171,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "DOMAIN_ID",
+        "NAME",
+        "IS_ENUMERATED",
+        "DESCRIPTION",
+        "DATA_TYPE",
+        "CODE",
+        "FACET_ID",
+        "IS_REFERENCE",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "MAINTENANCE_AGENCY_ID",
+        "DOMAIN_ID",
+        "NAME",
+        "IS_ENUMERATED",
+        "DESCRIPTION",
+        "DATA_TYPE",
+        "CODE",
+        "FACET_ID",
+        "IS_REFERENCE",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "797c12f0d496b930568265ae5f2549707fd0de0949cc353bbc464b2b6a080305",
+      "sha256": "4da4234cd8ce87cdf5780d6050c52ac58dabfebdd579dcb4c1c90963c71a9300"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/variable.csv",
+      "rows": 3331,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "VARIABLE_ID",
+        "CODE",
+        "NAME",
+        "DOMAIN_ID",
+        "DESCRIPTION",
+        "PARENT_VARIABLE_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "MAINTENANCE_AGENCY_ID",
+        "VARIABLE_ID",
+        "CODE",
+        "NAME",
+        "DOMAIN_ID",
+        "DESCRIPTION",
+        "PARENT_VARIABLE_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "4b9da7c5eafbc1c404d10b6b0cdd4a8a682477392f6920d1b2495865ae033224",
+      "sha256": "fe34460415e75301d5feb9d167907fbf2d50efb104bc2fb0dfc56b17f8c25a0b"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/framework_version.csv",
+      "rows": 1,
+      "old_header": [
+        "ID",
+        "MAINTENANCE_AGENCY_ID",
+        "FRAMEWORK_ID",
+        "VERSION_ID",
+        "IS_DRAFT",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "ID",
+        "MAINTENANCE_AGENCY_ID",
+        "FRAMEWORK_ID",
+        "IS_DRAFT",
+        "VERSION_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "5625ff6ec969a7c03e83a02fac95dcbbae67af469aa5b1f07b50246cf8394d1e",
+      "sha256": "bd21418c1f4124a7e1f3ae6dd617983bcb033c4d127e5fc43743ae1b078d9a87"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/framework.csv",
+      "rows": 1,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "FRAMEWORK_ID",
+        "NAME",
+        "CODE",
+        "DESCRIPTION"
+      ],
+      "header": [
+        "MAINTENANCE_AGENCY_ID",
+        "FRAMEWORK_ID",
+        "NAME",
+        "CODE",
+        "DESCRIPTION",
+        "REPORTING_POPULATION",
+        "OTHER_LINKS",
+        "ORDER_NUMBER",
+        "FRAMEWORK_STATUS"
+      ],
+      "old_sha256": "71d81f1b8bd567c3f6e60bf030e17c659413cab45a0bbb957a521b4ada02f14d",
+      "sha256": "738e847616e606d9df6591ea8c12796ae4f69e9258f805d9bcdac94f6b089e54"
+    }
+  ],
+  "archived_removed_values": [],
+  "compatibility_notes": []
+}

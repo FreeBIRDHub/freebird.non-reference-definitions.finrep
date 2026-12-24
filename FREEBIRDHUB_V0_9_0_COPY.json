@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "copied_on": "2026-11-18",
+  "version": "v0.9.0",
+  "repository": "FreeBIRDHub/freebird.eil67.non-reference-definitions.finrep",
+  "source": {
+    "repository_url": "https://github.com/RBirdwatcher/freebird.eil67.non-reference-definitions.finrep",
+    "ref": "v9.7.0",
+    "commit": "46f81ec10a1b789182a61d11b3a8c9632165aecc",
+    "version": "v9.7.0"
+  },
+  "history_preserved": true,
+  "csv_content_unchanged": true,
+  "scope": "Workspace and transitive module manifest dependencies"
+}
